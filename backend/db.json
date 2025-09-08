@@ -1,0 +1,94 @@
+{
+  "users": [
+    {
+      "email": "admin@example.com",
+      "password": "$2a$10$vOhJ6HTwZWcQVBuldOE4I.ubgfb.mCgMph63YbSghqEQZp3H7wwjq",
+      "role": "admin",
+      "id": 1
+    }
+  ],
+  "tasks": [],
+  "tickets": [
+    {
+      "title": "leon",
+      "description": "fat and stupid niga",
+      "userId": 1,
+      "id": 2
+    },
+    {
+      "title": "sss",
+      "description": "ssss",
+      "userId": 1,
+      "id": 3
+    },
+    {
+      "title": "wa",
+      "description": "wa",
+      "userId": 1,
+      "id": 4
+    },
+    {
+      "title": "wa",
+      "description": "aw",
+      "userId": 1,
+      "id": 5
+    },
+    {
+      "title": "s",
+      "description": "s",
+      "userId": 1,
+      "id": 6
+    },
+    {
+      "title": "sss",
+      "description": "sas",
+      "tags": [
+        1
+      ],
+      "id": 7
+    }
+  ],
+  "ticketReplies": [],
+  "tags": [
+    {
+      "name": "bug",
+      "id": 1
+    },
+    {
+      "name": "feature",
+      "id": 2
+    },
+    {
+      "name": "urgent",
+      "id": 3
+    }
+  ],
+  "taskTags": [],
+  "ticketTags": [
+    {
+      "ticketId": 2,
+      "tagId": 3,
+      "id": 11
+    },
+    {
+      "ticketId": 3,
+      "tagId": 1,
+      "id": 12
+    },
+    {
+      "ticketId": 4,
+      "tagId": 1,
+      "id": 13
+    },
+    {
+      "ticketId": 5,
+      "tagId": 2,
+      "id": 14
+    },
+    {
+      "ticketId": 6,
+      "tagId": 2,
+      "id": 15
+    }
+  ]
+}
